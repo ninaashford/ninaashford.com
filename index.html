@@ -135,6 +135,12 @@
   .role .org{color:var(--muted);font-weight:600;font-size:.95rem;margin:2px 0 0}
   .role p.desc{color:var(--ink-soft);margin:8px 0 0;font-size:.99rem;line-height:1.65;max-width:46em}
   .badge{display:inline-block;background:var(--gold-soft);color:var(--gold);border:1px solid color-mix(in srgb, var(--gold) 30%, transparent);font-size:.78rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;padding:3px 8px;border-radius:999px;margin-left:8px;vertical-align:middle}
+  .award-box{background:var(--gold-soft);border:1px solid color-mix(in srgb, var(--gold) 28%, transparent);border-left:4px solid var(--gold);border-radius:var(--radius);padding:16px 18px;margin-top:14px;max-width:46em}
+  .award-box .award-label{font-size:.76rem;font-weight:700;letter-spacing:.11em;text-transform:uppercase;color:var(--gold);margin:0 0 6px;display:flex;align-items:center;gap:7px}
+  .award-box .award-label::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--gold);flex:none}
+  .award-box h4{margin:0;font-family:"Newsreader",Georgia,serif;font-size:1.12rem;line-height:1.3;font-weight:600;color:var(--ink)}
+  .award-box .award-meta{margin:5px 0 0;font-size:.88rem;font-weight:600;color:var(--ink-soft)}
+  .award-box p.award-desc{margin:8px 0 0;font-size:.95rem;line-height:1.6;color:var(--ink-soft)}
 
   /* Education */
   .edu-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
@@ -304,6 +310,12 @@
             <h3>Clinical Assistant Professor</h3>
             <p class="org">Tufts University School of Medicine — Dept. of Public Health and Community Medicine</p>
             <p class="desc">Course lead for PH 277 The US Health Care System and PH 216 Health Care Organization Budget and Management; teaches PH 202. Co-Chair, MPH Admissions Committee.</p>
+            <div class="award-box" aria-label="Teaching award">
+              <p class="award-label">Faculty Teaching Award · May 2022</p>
+              <h4>Tony Schlaff Diversity, Equity, and Anti-Racism Faculty Teaching Award</h4>
+              <p class="award-meta">Tufts University · One of two inaugural recipients</p>
+              <p class="award-desc">Recognizes a public health faculty member for their dedication and actions to bring a DEIJ lens to their engagement with students through teaching and advising.</p>
+            </div>
           </div>
         </li>
         <li class="role">
