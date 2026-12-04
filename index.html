@@ -166,18 +166,21 @@
   .pres p{margin:3px 0 0;color:var(--muted);font-size:.94rem}
 
   /* Media */
-  .media-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:20px;align-items:stretch}
-  @media(max-width:820px){ .media-grid{grid-template-columns:1fr} }
-  .media-main{background:var(--teal-deep);color:#eaf6f3;border-radius:18px;padding:28px}
-  @media (prefers-color-scheme: dark){ .media-main{background:#1e332f;color:#eef2ef} }
-  .media-main h3{font-family:"Newsreader",Georgia,serif;font-size:1.7rem;line-height:1.15;margin:0 0 10px;font-weight:600}
-  .media-main p{color:#cfe6e0;line-height:1.65;margin:0 0 20px}
-  @media (prefers-color-scheme: dark){ .media-main p{color:#c8d3cd} }
-  .media-main .btn{background:#fff;color:#0a3a36;border-color:#fff}
-  .topics{display:grid;gap:12px}
-  .topic{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:16px 18px}
-  .topic strong{display:block;font-size:.98rem;line-height:1.4}
-  .topic span{color:var(--muted);font-size:.9rem}
+  .video-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:32px}
+  @media(max-width:760px){ .video-grid{grid-template-columns:1fr} }
+  .video-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column}
+  .video-embed{position:relative;aspect-ratio:16/9;background:#000}
+  .video-embed iframe{position:absolute;inset:0;width:100%;height:100%;border:0;display:block}
+  .video-caption{padding:15px 18px 17px}
+  .video-caption h3{margin:0;font-size:1rem;line-height:1.4;font-weight:600}
+  .video-caption p{margin:5px 0 0;color:var(--muted);font-size:.9rem;line-height:1.55}
+  .video-caption p .starts{color:var(--teal);font-weight:600}
+  .playlist-band{margin-top:26px;background:var(--teal-deep);color:#eaf6f3;border-radius:18px;padding:26px 28px;display:flex;flex-wrap:wrap;gap:16px 24px;align-items:center;justify-content:space-between}
+  @media (prefers-color-scheme: dark){ .playlist-band{background:#1e332f;color:#eef2ef} }
+  .playlist-band h3{font-family:"Newsreader",Georgia,serif;font-size:1.45rem;line-height:1.15;margin:0;font-weight:600}
+  .playlist-band p{color:#cfe6e0;line-height:1.6;margin:6px 0 0;max-width:38em}
+  @media (prefers-color-scheme: dark){ .playlist-band p{color:#c8d3cd} }
+  .playlist-band .btn{background:#fff;color:#0a3a36;border-color:#fff;flex:none}
 
   /* Connect */
   .connect-box{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:28px;display:grid;grid-template-columns:1.2fr .8fr;gap:28px;align-items:center}
@@ -485,18 +488,64 @@
         <li class="pres"><span class="yr">2017</span><div><h3>Symposium Speaker</h3><p>American Diabetes Association, 77th Scientific Sessions</p></div></li>
       </ul>
 
-      <div class="media-grid" style="margin-top:32px">
-        <div class="media-main">
-          <h3>Watch: Speaking Events</h3>
-          <p>A curated playlist of talks, interviews, and media appearances — including Scripps News' <em>The Why</em> on maternal health deserts, the National Public Health Week proclamation with the County Executive, and “How I Survived Postpartum Depression.”</p>
-          <a class="btn" href="https://youtube.com/playlist?list=PLqO15UerChUWfvY68vqVjzd7GA24l3003&si=C-WvdjAoBHD1CGKv" target="_blank" rel="noopener">Open the YouTube playlist ↗</a>
+      <div class="video-grid">
+        <article class="video-card">
+          <div class="video-embed">
+            <iframe src="https://www.youtube-nocookie.com/embed/FkEDuMO9q8g" title="Interview — Dr. Nina Ashford, Chief of Public Health Services" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          </div>
+          <div class="video-caption">
+            <h3>Interview — Dr. Nina Ashford, Chief of Public Health Services</h3>
+            <p>A sit-down interview on her own channel about leading public health in Montgomery County. · 10:04</p>
+          </div>
+        </article>
+
+        <article class="video-card">
+          <div class="video-embed">
+            <iframe src="https://www.youtube-nocookie.com/embed/EAq_24H-QnI" title="Scripps News — “The Why” Talks Maternal Health Deserts" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          </div>
+          <div class="video-caption">
+            <h3>Scripps News — “The Why” Talks Maternal Health Deserts</h3>
+            <p>A national news segment with the Tufts Center for Black Maternal Health and Reproductive Justice on communities without maternity care. · 5:17</p>
+          </div>
+        </article>
+
+        <article class="video-card">
+          <div class="video-embed">
+            <iframe src="https://www.youtube-nocookie.com/embed/jTnOSCydqnQ" title="How I Survived Postpartum Depression" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          </div>
+          <div class="video-caption">
+            <h3>How I Survived Postpartum Depression</h3>
+            <p>Dr. Ashford tells her own story of postpartum depression — personal story, public purpose. Story Extreme. · 10:34</p>
+          </div>
+        </article>
+
+        <article class="video-card">
+          <div class="video-embed">
+            <iframe src="https://www.youtube-nocookie.com/embed/60ahNN9blr0?start=748" title="Rep. Raskin Roundtable at DHHS on Healthcare Coverage Concerns" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          </div>
+          <div class="video-caption">
+            <h3>Rep. Raskin Roundtable at DHHS on Healthcare Coverage Concerns</h3>
+            <p>Montgomery County roundtable on health coverage, hosted at DHHS. <span class="starts">The player opens at Dr. Ashford's remarks (12:28).</span> · 52:49</p>
+          </div>
+        </article>
+
+        <article class="video-card">
+          <div class="video-embed">
+            <iframe src="https://www.youtube-nocookie.com/embed/pQ8C5FnvtFg?start=534" title="National Public Health Week Proclamation" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          </div>
+          <div class="video-caption">
+            <h3>National Public Health Week Proclamation</h3>
+            <p>With Councilmember Albornoz and the County Executive, Montgomery County Council. <span class="starts">The player opens at Dr. Ashford's remarks (8:54).</span> · 17:08</p>
+          </div>
+        </article>
+      </div>
+
+      <div class="playlist-band">
+        <div>
+          <h3>More on the Speaking Events playlist</h3>
+          <p>The full playlist on YouTube collects additional talks, interviews, council appearances, and media segments beyond the five featured here.</p>
         </div>
-        <div class="topics">
-          <div class="topic"><strong>Maternal health deserts &amp; Black maternal health</strong><span>Scripps News · Center for Black Maternal Health and Reproductive Justice</span></div>
-          <div class="topic"><strong>As Chief of Public Health</strong><span>Interviews and briefings on coverage, access, and county health priorities</span></div>
-          <div class="topic"><strong>National Public Health Week</strong><span>Proclamation with the Montgomery County Executive and Council</span></div>
-          <div class="topic"><strong>Personal story, public purpose</strong><span>“How I Survived Postpartum Depression”</span></div>
-        </div>
+        <a class="btn" href="https://youtube.com/playlist?list=PLqO15UerChUWfvY68vqVjzd7GA24l3003&si=C-WvdjAoBHD1CGKv" target="_blank" rel="noopener">Open the YouTube playlist ↗</a>
       </div>
     </div>
   </section>
